@@ -1,35 +1,35 @@
 {
  "_만든이": "tools/make-today.py — 손으로 고치지 않는다",
- "날짜": "2026-11-27",
+ "날짜": "2026-11-28",
  "편": [
   {
    "키": "종합",
    "이름": "종합",
    "slug": "jonghap",
    "시각": "06:00",
-   "헤드라인": "광역전철 445대 지연, 준법투쟁 이틀째 x",
+   "헤드라인": "금요일 밤 10시, 설계실 직원 소집 x",
    "이슈": [
     {
-     "제목": "준법투쟁 이틀째, 445대 지연",
+     "제목": "DL 회장, 밤 10시 직원 소집",
      "분야": "사회"
     },
     {
-     "제목": "손연재 부부, 30억 후원 약속",
+     "제목": "최민정, 1000m 4연속 금",
+     "분야": "스포츠"
+    },
+    {
+     "제목": "에어컨 던진 40대 실형",
+     "분야": "사회"
+    },
+    {
+     "제목": "골든, 영국 차트 75주 연속",
      "분야": "연예"
-    },
-    {
-     "제목": "코스닥 8% 급등, 사이드카",
-     "분야": "경제"
-    },
-    {
-     "제목": "OTT 상담 53건→417건",
-     "분야": "생활"
     }
    ],
-   "유튜브": "https://youtube.com/watch?v=iBtVxyH2wng",
-   "인스타": "https://www.instagram.com/reel/DgQmMuyM3NK/",
-   "표지": "/assets/front/2026-11-27-jonghap.jpg"
+   "유튜브": "https://youtube.com/watch?v=Bafti4TCnQY",
+   "인스타": "https://www.instagram.com/reel/DgTK5WJhJlb/",
+   "표지": "/assets/front/2026-11-28-jonghap.jpg"
   }
  ],
- "인스타_카드": "https://www.instagram.com/p/DgQmXGMj7zM/"
+ "인스타_카드": "https://www.instagram.com/p/DgTLFw3E7vB/"
 }
