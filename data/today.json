@@ -1,35 +1,35 @@
 {
  "_만든이": "tools/make-today.py — 손으로 고치지 않는다",
- "날짜": "2026-11-30",
+ "날짜": "2026-12-01",
  "편": [
   {
    "키": "종합",
    "이름": "종합",
    "slug": "jonghap",
    "시각": "06:00",
-   "헤드라인": "시진핑 초청, 김정은 국빈 방중 x",
+   "헤드라인": "한양대 논술 초소형 카메라 수험생 구속영장 청구 x",
    "이슈": [
     {
-     "제목": "김정은, 국빈 방중",
+     "제목": "한양대 논술 초소형 카메라",
+     "분야": "사회"
+    },
+    {
+     "제목": "강릉 산불",
+     "분야": "사회"
+    },
+    {
+     "제목": "북중 정상회담",
      "분야": "세계"
     },
     {
-     "제목": "세종 중학교 흉기 난동",
-     "분야": "사회"
-    },
-    {
-     "제목": "한덕수 1심 징역 3년",
-     "분야": "사회"
-    },
-    {
-     "제목": "갓세븐 마크 결혼 발표",
+     "제목": "BTS 빌보드 1위",
      "분야": "연예"
     }
    ],
-   "유튜브": "https://youtube.com/watch?v=2IZ7UHdrv5U",
-   "인스타": "https://www.instagram.com/reel/DgYUgaaBMPB/",
-   "표지": "/assets/front/2026-11-30-jonghap.jpg"
+   "유튜브": "https://youtube.com/watch?v=6eDOj_6n5ZA",
+   "인스타": "https://www.instagram.com/reel/Dga5SQXxbx3/",
+   "표지": "/assets/front/2026-12-01-jonghap.jpg"
   }
  ],
- "인스타_카드": "https://www.instagram.com/p/DgYUr8Nj_KS/"
+ "인스타_카드": "https://www.instagram.com/p/Dga5dHDH39b/"
 }
