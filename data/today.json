@@ -1,35 +1,35 @@
 {
  "_만든이": "tools/make-today.py — 손으로 고치지 않는다",
- "날짜": "2026-12-02",
+ "날짜": "2026-12-03",
  "편": [
   {
    "키": "종합",
    "이름": "종합",
    "slug": "jonghap",
    "시각": "06:00",
-   "헤드라인": "이해욱 DL그룹 회장 경찰 수사 착수 x",
+   "헤드라인": "구자욱 SSG 8년 308억 역대 최고 x",
    "이슈": [
     {
-     "제목": "DL그룹 회장 경찰 수사",
+     "제목": "구자욱 SSG 8년 308억",
+     "분야": "스포츠"
+    },
+    {
+     "제목": "김건희 징역 5년 확정",
      "분야": "사회"
     },
     {
-     "제목": "논술 AI 커닝 구속",
-     "분야": "사회"
-    },
-    {
-     "제목": "워런 버핏 별세",
-     "분야": "세계"
-    },
-    {
-     "제목": "전도연 뉴욕 여우주연상",
+     "제목": "김세의 보석 허가",
      "분야": "연예"
+    },
+    {
+     "제목": "정년 65세 법안 발의",
+     "분야": "생활"
     }
    ],
-   "유튜브": "https://youtube.com/watch?v=K8RjST8SEG8",
-   "인스타": "https://www.instagram.com/reel/DgdeFfvAo_S/",
-   "표지": "/assets/front/2026-12-02-jonghap.jpg"
+   "유튜브": "https://youtube.com/watch?v=hnA_xYXDmVM",
+   "인스타": "https://www.instagram.com/reel/DggCyL_gspw/",
+   "표지": "/assets/front/2026-12-03-jonghap.jpg"
   }
  ],
- "인스타_카드": "https://www.instagram.com/p/DgdePqJj2Or/"
+ "인스타_카드": "https://www.instagram.com/p/DggC9CQjwFU/"
 }
