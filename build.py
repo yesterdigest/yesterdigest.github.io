@@ -468,11 +468,12 @@ def view_yesterdigest(cfg, data):
         <div class="section-inner">
           <p class="sec-k"><span>What we do</span><span>Three steps</span></p>
           <div class="section-heading reveal">
-            <h2 id="about-title">두 곳에서 확인한<br>소식만 한입에</h2>
+            <h2 id="about-title">고르고, 확인하고,<br>한입 크기로.</h2>
             <!-- 🔴 여기 있던 구글 OAuth 두 문장은 «맨 아래» oauth_note() 로 옮겼다
                  (유진님 2026-09-12 08:53 · 09:48). 지운 것이 아니라 «옮긴» 것이다 — 되돌리지 마라. -->
             <div class="about-side">
-              <p>어제의 이슈를 매일 아침 6시 종합편으로 정리해요. 낮과 저녁엔 그날 큰 소식을 단일편으로, 모두 출처 2곳 이상 확인한 것만 인스타그램과 유튜브에 올립니다.</p>
+              <p>어제 하루를 한입 크기로 잘라 아침 6시에 놓아두고, 낮과 저녁에는 그날의 큰 소식을 한 편씩 더합니다.
+                 빠르기보다 무엇을 골랐고 어떻게 확인했는지를 먼저 챙깁니다.</p>
             </div>
             <figure class="about-figure">""" + 편집자('jonghap', '신문을 든 어제한입 캐릭터 «편집자»', 'about-ch') + """</figure>
           </div>
@@ -1037,7 +1038,7 @@ PAGE = """<!doctype html>
           근거: 유진님 16:09 「A안, 스레드 프로필 내가 바꿀게 그 외는 너가 전부 추천하는대로 바꿔」 → 팀장 추천 ① 레터링. 제목 글씨는 주아 그대로(②). -->
   <script>(function(){var d=document.documentElement,t='light';try{if(localStorage.getItem('yd-theme')==='dark')t='dark';}catch(e){}d.setAttribute('data-theme',t);if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#14171C');}try{if(/[?&]masthead=lettering(&|$)/.test(location.search))d.setAttribute('data-masthead','lettering');}catch(e){}})();</script>
   <title>%(CH)s | YesterDigest</title>
-  <meta name="description" content="두 곳에서 확인한 소식만 한입에. 어제의 이슈를 매일 아침 6시 종합편으로 정리해요. 낮과 저녁엔 그날 큰 소식을 단일편으로, 모두 출처 2곳 이상 확인한 것만 인스타그램과 유튜브에 올립니다.">
+  <meta name="description" content="어제의 뉴스를 한입 크기로. 매일 아침 6시 종합편, 낮과 저녁에는 그날의 큰 소식을 Instagram과 YouTube에 올립니다.">
   <link rel="canonical" href="https://yesterdigest.com/">
 
   <!-- 카톡·트위터·페북에 «주소를 붙였을 때» 뜨는 것.
