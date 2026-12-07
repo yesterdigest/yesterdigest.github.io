@@ -1,39 +1,35 @@
 {
  "_만든이": "tools/make-today.py — 손으로 고치지 않는다",
- "날짜": "2026-12-06",
+ "날짜": "2026-12-07",
  "편": [
   {
    "키": "종합",
    "이름": "종합",
    "slug": "jonghap",
    "시각": "06:00",
-   "헤드라인": "AI 기업 신입 채용 줄 것 43.7% 늘 것 38.2%｜티파니 영 서울 공연 취소 · 일본은행 1.5% 인상 방침 x",
+   "헤드라인": "LG에너지솔루션 해킹에 공장 15곳 중 10곳 재개｜헴스워스 KBS 기상캐스터 · 이동경 2년 연속 MVP x",
    "이슈": [
     {
-     "제목": "AI 시대 신입 채용 전망",
+     "제목": "LG엔솔 해킹에 공장 멈춤",
      "분야": "경제"
     },
     {
-     "제목": "티파니 영 서울 콘서트 취소",
+     "제목": "헴스워스 KBS 기상캐스터",
      "분야": "연예"
     },
     {
-     "제목": "일본은행 금리 1.5% 인상 방침",
-     "분야": "경제"
-    },
-    {
-     "제목": "내신 인증글 학교 허위 확인",
-     "분야": "사회"
-    },
-    {
-     "제목": "원태인 4년 195억 잔류",
+     "제목": "이동경 2년 연속 MVP",
      "분야": "스포츠"
+    },
+    {
+     "제목": "SM, 숙소 침입 사생팬 고소",
+     "분야": "연예"
     }
    ],
-   "유튜브": "https://youtube.com/watch?v=mH07ZHKkbtw",
-   "인스타": "https://www.instagram.com/reel/DgnxRLXhCMB/",
-   "표지": "/assets/front/2026-12-06-jonghap.jpg"
+   "유튜브": "https://youtube.com/watch?v=q6rWhseIRzc",
+   "인스타": "https://www.instagram.com/reel/DgqWEGAJHcu/",
+   "표지": "/assets/front/2026-12-07-jonghap.jpg"
   }
  ],
- "인스타_카드": "https://www.instagram.com/p/DgnxePrkraE/"
+ "인스타_카드": "https://www.instagram.com/p/DgqWP2UE6Oq/"
 }
