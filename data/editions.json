@@ -3,6 +3,27 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-08",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/watch?v=cdT773ksFz4",
+          "인스타_릴스": "https://www.instagram.com/reel/DgrfzRKhoUW/"
+        }
+      },
+      "유튜브": "https://youtube.com/watch?v=cdT773ksFz4",
+      "인스타_릴스": "https://www.instagram.com/reel/DgrfzRKhoUW/",
+      "인스타_카드": "https://www.instagram.com/p/Dgrf9IGn_Il/",
+      "이슈": [
+        "트럼프, 셧다운 땐 미군 이동",
+        "청년임대 재계약 한 번 더",
+        "대전 강도살인 피의자 신상 공개",
+        "박인비 명예의 전당"
+      ],
+      "카드수": 6,
+      "요일색": "#FDB426",
+      "표지": "/assets/cover/2026-12-08.jpg"
+    },
+    {
       "날짜": "2026-12-07",
       "편별": {
         "종합": {
