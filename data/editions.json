@@ -3,6 +3,27 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-09",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/watch?v=UwL2vyteYs8",
+          "인스타_릴스": "https://www.instagram.com/reel/Dgvfp83sQvr/"
+        }
+      },
+      "유튜브": "https://youtube.com/watch?v=UwL2vyteYs8",
+      "인스타_릴스": "https://www.instagram.com/reel/Dgvfp83sQvr/",
+      "인스타_카드": "https://www.instagram.com/p/Dgvf2HSEnnH/",
+      "이슈": [
+        "삼성 모덱서스 19조 인수",
+        "히로시마 치과 총격",
+        "넥쏘 수소 기네스 기록",
+        "이민호·송강호 허깨비"
+      ],
+      "카드수": 6,
+      "요일색": "#FDB426",
+      "표지": "/assets/cover/2026-12-09.jpg"
+    },
+    {
       "날짜": "2026-12-08",
       "편별": {
         "종합": {
