@@ -3,6 +3,27 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-16",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/watch?v=riA_zcIODpk",
+          "인스타_릴스": "https://www.instagram.com/reel/DhAhEElqzxN/"
+        }
+      },
+      "유튜브": "https://youtube.com/watch?v=riA_zcIODpk",
+      "인스타_릴스": "https://www.instagram.com/reel/DhAhEElqzxN/",
+      "인스타_카드": "https://www.instagram.com/p/DhAhZTFj_Rj/",
+      "이슈": [
+        "넷플릭스 «하렘의 남자들» 출연진",
+        "젠슨 황, 증언 추가 인정 보도",
+        "청년 고용률, 11월 기준 6년 만에 최저",
+        "주사액에 락스, 방사선사 송치"
+      ],
+      "카드수": 6,
+      "요일색": "#FDB426",
+      "표지": "/assets/cover/2026-12-16.jpg"
+    },
+    {
       "날짜": "2026-12-15",
       "편별": {
         "종합": {
