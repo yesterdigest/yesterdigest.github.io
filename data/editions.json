@@ -3,6 +3,27 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-22",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/shorts/FZw-qJYWE7Y",
+          "인스타_릴스": "https://www.instagram.com/reel/DhQ9-71Bx96/"
+        }
+      },
+      "유튜브": "https://youtube.com/shorts/FZw-qJYWE7Y",
+      "인스타_릴스": "https://www.instagram.com/reel/DhQ9-71Bx96/",
+      "인스타_카드": "https://www.instagram.com/p/DhQ-KBAAa3A/",
+      "이슈": [
+        "동국대 AI 부정행위 의심",
+        "캄보디아 46명 송환",
+        "고액 체납자 명단",
+        "머스크 아이 계좌 주식"
+      ],
+      "카드수": 6,
+      "요일색": "#FDB426",
+      "표지": "/assets/cover/2026-12-22.jpg"
+    },
+    {
       "날짜": "2026-12-21",
       "편별": {
         "종합": {
