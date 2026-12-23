@@ -3,6 +3,19 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-23",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/shorts/nSiz_XayjOc",
+          "인스타_릴스": "https://www.instagram.com/reel/DhTi3PVRlVE/"
+        }
+      },
+      "유튜브": "https://youtube.com/shorts/nSiz_XayjOc",
+      "인스타_릴스": "https://www.instagram.com/reel/DhTi3PVRlVE/",
+      "인스타_카드": "https://www.instagram.com/p/DhTjBftEzdc/",
+      "표지": "/assets/cover/2026-12-23.jpg"
+    },
+    {
       "날짜": "2026-12-22",
       "편별": {
         "종합": {
