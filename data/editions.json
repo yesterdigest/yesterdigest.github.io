@@ -3,6 +3,28 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-26",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/shorts/KvAiHm_2xBc",
+          "인스타_릴스": "https://www.instagram.com/reel/DhbRKHstD8Y/"
+        }
+      },
+      "유튜브": "https://youtube.com/shorts/KvAiHm_2xBc",
+      "인스타_릴스": "https://www.instagram.com/reel/DhbRKHstD8Y/",
+      "인스타_카드": "https://www.instagram.com/p/DhbRWXygRpl/",
+      "이슈": [
+        "NBA 첫 부자 맞대결",
+        "기름값 32주 연속 하락",
+        "편의점 점주 심폐소생술",
+        "듄 3 100만 · 둠스데이 52만",
+        "서인영 교회 혼인예배"
+      ],
+      "카드수": 7,
+      "요일색": "#FDB426",
+      "표지": "/assets/cover/2026-12-26.jpg"
+    },
+    {
       "날짜": "2026-12-25",
       "편별": {
         "종합": {
