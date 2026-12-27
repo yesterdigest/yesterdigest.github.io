@@ -3,6 +3,27 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-27",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/shorts/3AGGep9zADA",
+          "인스타_릴스": "https://www.instagram.com/reel/DhcK61wRk1S/"
+        }
+      },
+      "유튜브": "https://youtube.com/shorts/3AGGep9zADA",
+      "인스타_릴스": "https://www.instagram.com/reel/DhcK61wRk1S/",
+      "이슈": [
+        "홀란 EPL 통산 128골",
+        "마약 판매상 인질 일당 검거",
+        "연세대 주민번호 유출",
+        "경주 공무원 캄보디아 구금",
+        "김영희 첫 KBS 대상"
+      ],
+      "카드수": 7,
+      "요일색": "#FDB426",
+      "표지": "/assets/cover/2026-12-27.jpg"
+    },
+    {
       "날짜": "2026-12-26",
       "편별": {
         "종합": {
