@@ -3,6 +3,18 @@
   "_출처": "docs/records/publish-log.jsonl (결과.상태=올림)",
   "편": [
     {
+      "날짜": "2026-12-31",
+      "편별": {
+        "종합": {
+          "유튜브": "https://youtube.com/shorts/GeFNaxXC5Sc",
+          "인스타_릴스": "https://www.instagram.com/reel/DhmchrNo6Xf/"
+        }
+      },
+      "유튜브": "https://youtube.com/shorts/GeFNaxXC5Sc",
+      "인스타_릴스": "https://www.instagram.com/reel/DhmchrNo6Xf/",
+      "표지": "/assets/cover/2026-12-31.jpg"
+    },
+    {
       "날짜": "2026-12-30",
       "편별": {
         "종합": {
